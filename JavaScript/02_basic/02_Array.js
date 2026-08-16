@@ -26,7 +26,12 @@ console.log(a)
 console.log(b)
 console.log(c)
 
+let sc1 = 100;
+let sc2 = 200;
+let sc3 = 300;
 
+let arrayScore = Array.of(sc1, sc2, sc3)
+console.log(arrayScore);
 
 
 
